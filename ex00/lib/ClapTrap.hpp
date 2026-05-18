@@ -6,7 +6,7 @@
 /*   By: mrapp-he <mrapp-he@student.42lisboa.com>   +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/04/20 11:30:44 by mrapp-he          #+#    #+#             */
-/*   Updated: 2026/04/30 11:32:48 by mrapp-he         ###   ########.fr       */
+/*   Updated: 2026/05/15 16:45:46 by mrapp-he         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -33,10 +33,10 @@ class ClapTrap {
 		~ClapTrap(void);
 		ClapTrap(std::string name);
 		ClapTrap(const ClapTrap& other);
+		ClapTrap& operator=(const ClapTrap& other);
 		void takeDamage(unsigned int amount);
 		void beRepaired(unsigned int amount);
 		void attack(const std::string& target);
-		ClapTrap& operator=(const ClapTrap& other);
 };
 
 #endif
